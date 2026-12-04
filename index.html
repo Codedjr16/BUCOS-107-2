@@ -1,0 +1,332 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<title>COS 107 Assignment </title>
+</head>
+
+<body>
+  <header id="top">
+<h1>COS 107</h1>
+<p> HTML Group Assignment </p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#members">Members</a></li>
+<li><a href="#audio-video">Audio & Video</a></li>
+<li><a href="#linking">Internal Linking</a></li>
+<li><a href="#table">Tables</a></li>
+<li><a href="#forms">Forms</a></li>
+<li><a href="#semantic">Semantic Tags</a></li>
+<li><a href="#entities">Entitles</a></li>
+</ul>
+</nav>
+
+
+<main>
+
+<section id="about">
+
+<h2>About this project </h2>
+<p>Welcome to our COS107 group assignment.This project demonstates the HTML topics we have studied so far in class</p>
+<p>The topics covered include audio and video element, internal linking, HTML tables, forms, semantic tags and HTML entitles</p>
+</section>
+
+
+<section id="members">
+<h2>Our group members </h2>
+<p>The table below contains the information of all memebers in our group</p>
+
+<table>
+
+<thead>
+<tr>
+<th>S/N</th>
+<th>Name</th>
+<th>Matric Number</th>
+<th>Department</th> 
+</tr>
+</thead>
+
+
+<tbody>
+<tr>
+<td>1</td>
+<td>Jayeoba Babafemi Oluwafela</td>
+<td>26/0580</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>John Mercy Ejiro</td>
+<td>26/0444</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Johnson Emmanuel Oluwadamilare</td>
+<td>26/0235</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Joseph David Osamudiamen</td>
+<td>26/0910</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Kasali Azeez Ayomide </td>
+<td>26/0372</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Kazeem Kelvin</td>
+<td>26/2336</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Kehinde Adedayo paul</td>
+<td>26/1112</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Kelechi Chibuike Craig</td>
+<td>26/0047</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>Kelvin Kingston Chibuikem</td>
+<td>26/0532</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Ken-levi Cedar</td>
+<td>26/1425</td>
+<td>Computer Science</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Kenneth Desmond Chidera</td>
+<td>26/1282</td>
+<td>Computer Science</td>
+</tr>
+
+<!--Add the remaninning members -->
+</tbody>
+</table>
+</section>
+
+
+<section id="audio-video">
+<h2>HTML Audio and Video Elements </h2>
+<h3>Audio Elements </h3>
+<p>The HTML elements is use to add sound or music to a webpage. The controls attribute allows users to play, pause, and control the volume.</p>
+<audio controls>
+ <source src="audio.wav" type="audio/wav"> Your browser does not aupport audio </audio>
+
+
+<h3>Video Elements </h3>
+<p>The HTML video elements allows developers to displays videos on a webpage.Its support controls such as play, pause and volume.</p>
+<video controls width="500">
+ <source  src="football.mp4" type="video/mp4">
+Your broswer does not support video 
+</video>
+</section>
+
+
+
+<section id="linking">
+<h2>Internal linking</h2>
+<p>Internal linking is the process of connecting differents scetions of the same webpage using anchor tags. </p>
+<p>The href attributes points to the ID of the section we want to vist.
+<h3>Examples of internla linking </h3>
+<ul>
+<li><a href="#members">Go To  Group Members</a></li>
+<li><a href="#table">Go TO Tables</a></li>
+<li><a href="#forms">Go To Forms</a></li>
+<li><a href="#entities">Go To HTML Entities</a></li>
+<li><a href="#top">Back To Top</a></li>
+</ul>
+</section>
+
+
+
+<section id="table">
+<h2>HTML Tables </h2>
+<p>HTML tables are used to organise information into rows and columns</p>
+<p>The table element creates a table. The tr elemnts creates rows, th creates heading cells, and the td creates the data cells. </p>
+
+<h3>Course List</h3>
+<table>
+<caption>Semester Course List</caption>
+<thead>
+<tr>
+<th>Code</th>
+<th>Couurse Title</th>
+<th>Unit</th>
+</thead>
+<tbody>
+<tr>
+<td>BU-COSC 107</td>
+<td>Web Programming </td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>GEDS 105</td>
+<td>Use of libary  </td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>MTH 101</td>
+<td>General Mathematics </td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>PHYS 101</td>
+<td>General Physics</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>STAT 101 </td>
+<td>Intoductory Statistics </td>
+<td>2</td>
+</tr>
+
+
+</tbody>
+</table>
+</section>
+
+
+<section id="forms">
+<h2>HTML forms </h2>
+<p>HTML forms are used to collect informatiom from users.They contains elements such as text fields, password fields, radio buttons, checkboxes and dropdown lists</p>
+<h3>Students Registration Form</h3>
+<form>
+<label for="full-name">Full Name: </label>
+<input type="text" id="full-name" name="fill-name" placeholder="Enter your full name" required >
+
+<label for="email">Email Address: </label>
+<input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" placeholder="Enter your email" required>
+
+<label for="matric">Matric Number:</label>
+<input type="text" id="matric" name="matric" placeholder="Enter your matric number" required>
+
+<label for="department">Departments: </label>
+<select id="department" name="department">
+<option value="">Select Department</option>
+<option>Computer Science</option>
+<option>Cyber Security</option>
+<option>Information Technology</option>
+<option>Sofware Engineering</option>
+</select>
+
+
+<fieldset>
+<legend>Gender</legend>
+<label>
+<input type="radio" name="gender" value="male">Male
+</label>
+
+<label>
+<input type="radio" name="gender" value="female">Female
+</label>
+</fieldset>
+
+<fieldset>
+<legend>Areas of interest</legend>
+
+<label>
+<input type="checkbox" name="interest" value="web">Web Development
+</label>
+
+
+<label>
+<input type="checkbox" name="interest" value="programming">Programming
+</label>
+
+
+<label>
+<input type="checkbox" name="interest" value="networking">Networking
+</label>
+
+
+<label>
+<input type="checkbox" name="interest" value="web">Web Development
+</label>
+</fieldset>
+
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" name="dob">
+
+<label for="message">Additional information</label>
+<textarea id="message" name="message" rows="5" placeholder="Enter your message">
+</textarea>
+
+<button type="submit">Submit Form </button>
+
+</form>
+</section>
+
+
+<section id="semantic">
+<h2>HTML semantic Tags </h2>
+<p>Semantic HTML uses elements whose names describe their purpose, such as header, nav, main, section, footer.Semantic structure improves readability, accessibility and maintainability.</p>
+<h3>Common semantic</h3>
+<ul>
+<li><strong>Header:</strong>Defines the introductory.</li>
+<li><strong>Nav:</strong>Defines navigation links.</li>
+<li><strong>Main:</strong>Contains the main content.</li>
+<li><strong>Section:</strong>Group related content.</li>
+<li><strong>Article:</strong>Contains independent content.</li>
+<li><strong>Aside:</strong>Contains related information.</li>
+<li><strong>Footer:</strong>Defines the footer of a page.</li>
+<li><strong>Figure:</strong>Group media or illutrations.</li>
+</ul>
+</section>
+
+<section id="entities">
+<h2>HTML Entities</h2>
+<p>HTML entities are specail codes used to display reserved characters and symbols in HTML</p>
+<p>They are useful when displaying characters that HTML normally interprets as code</p>
+<h3>Common HTML entities</h3>
+</section>
+
+
+
+<section id="conclusion">
+<h2>Conclusion </h2>
+<p>In conclusion, This project has helped us understand the basic concept of HTML and how they are used in web development </p>
+<p>We have demonstrated audio and video elemnts, internal linking, tables, forms, semantic tags and HTML entities</p>
+<a href="#top">Back to Top</a>
+</section>
+
+
+
+</main>
+
+</body>
